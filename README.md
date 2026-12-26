@@ -1,30 +1,44 @@
-# Saas Ops
+# ☁️ SaaS Ops Steroid
 
-**Saas Ops for small business — local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.**
+**MRR, churn and runway for subscription software.**
 
-![Saas Ops](assets/hero.svg)
+Twelve calculators with real business formulas, live results, favourites, copyable summaries, JSON import/export — plus a local **Customers & releases** board to track the real thing. One file, runs entirely in your browser, built for SaaS founders and indie software makers who want the number now, not another subscription.
 
-## What it does
+![SaaS Ops Steroid](assets/hero.svg)
 
-- Plan and prioritise work without a cloud account.
-- Track items, people, money and deadlines locally.
-- Draft reminders and follow-ups; a human approves before anything is sent.
-- Works offline in the browser; data stays in localStorage on your device.
+## Try it
 
-## Run it
+Open `index.html`, or use the live page: https://m1000coder.github.io/saas-ops-steroid/
 
-Open the GitHub Pages site, or open `index.html` in any modern browser. No build step, no dependencies.
+Pick a tool, type your numbers, read the result. Add entries to the Customers & releases board; everything is remembered on this device only.
 
-## Agents
+## The 12 tools
 
-- **saas-ops-planner** — Plan the day, week and priorities.
-- **saas-ops-tracker** — Track status, stock, money and deadlines.
-- **saas-ops-follow-up** — Draft reminders and follow-up messages for human approval.
+- **MRR** (€/month)
+- **ARR** (€/year)
+- **Net revenue churn** (%)
+- **Expansion MRR share** (%)
+- **LTV** (€)
+- **CAC payback months** (months)
+- **Trial conversion** (%)
+- **Activation rate** (%)
+- **Support tickets per 100** (per 100 customers)
+- **Gross margin** (%)
+- **Rule of 40 score** (score)
+- **Break-even customers** (customers)
 
-## Topics
+## Inspired by what works, built original
 
-`saas-ops` · `business` · `automation` · `ai-agents` · `local-first` · `offline`
+The functions here — planning, booking, pipeline, occupancy and margin tracking — are the ones that made large business platforms successful. This is an original, local-first take: own name, own code, no affiliation, no account, and your data never leaves your device.
 
-## Licence
+## Honest limits
 
-MIT — see [LICENSE](LICENSE).
+- Estimates from standard formulas and the assumptions shown in each field — verify critical values (money, safety, law, health) before acting.
+- Local-first means no shared multi-user sync, no payments and no automatic reminders; export JSON to back up or move your board.
+- Nothing is uploaded: no tracking, works offline after first load.
+
+## Run the tests
+
+```bash
+node tests/test.js
+```

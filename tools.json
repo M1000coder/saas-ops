@@ -1,0 +1,190 @@
+[
+ {
+  "name": "MRR",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Customers",
+    "default": 840.0
+   },
+   {
+    "label": "ARPU (\u20ac)",
+    "default": 29.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "ARR",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "MRR (\u20ac)",
+    "default": 24360.0
+   }
+  ],
+  "expr": "a*12"
+ },
+ {
+  "name": "Net revenue churn",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Churned MRR (\u20ac)",
+    "default": 980.0
+   },
+   {
+    "label": "Start MRR (\u20ac)",
+    "default": 24360.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Expansion MRR share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Expansion (\u20ac)",
+    "default": 1240.0
+   },
+   {
+    "label": "Start MRR (\u20ac)",
+    "default": 24360.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "LTV",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "ARPU (\u20ac)",
+    "default": 29.0
+   },
+   {
+    "label": "Gross margin (%)",
+    "default": 82.0
+   },
+   {
+    "label": "Monthly churn (%)",
+    "default": 3.4
+   }
+  ],
+  "expr": "a*b/100/(c/100)"
+ },
+ {
+  "name": "CAC payback months",
+  "unit": "months",
+  "fields": [
+   {
+    "label": "CAC (\u20ac)",
+    "default": 210.0
+   },
+   {
+    "label": "ARPU (\u20ac)",
+    "default": 29.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/(b*c/100)"
+ },
+ {
+  "name": "Trial conversion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Converted",
+    "default": 64.0
+   },
+   {
+    "label": "Trials",
+    "default": 410.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Activation rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Activated",
+    "default": 286.0
+   },
+   {
+    "label": "Signups",
+    "default": 410.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Support tickets per 100",
+  "unit": "per 100 customers",
+  "fields": [
+   {
+    "label": "Tickets month",
+    "default": 132.0
+   },
+   {
+    "label": "Customers",
+    "default": 840.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Gross margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 24360.0
+   },
+   {
+    "label": "Hosting+support (\u20ac)",
+    "default": 4380.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Rule of 40 score",
+  "unit": "score",
+  "fields": [
+   {
+    "label": "Growth (%)",
+    "default": 38.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": -6.0
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Break-even customers",
+  "unit": "customers",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 19800.0
+   },
+   {
+    "label": "ARPU (\u20ac)",
+    "default": 29.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/(b*c/100)"
+ }
+]
